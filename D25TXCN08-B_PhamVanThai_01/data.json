@@ -1,0 +1,47 @@
+[
+  {
+    "id": "SV001",
+    "ten": "Nguyen Van A",
+    "diem_toan": 8.5,
+    "diem_ly": 7,
+    "diem_hoa": 9,
+    "diem_tb": 8.17,
+    "xep_loai": "Giỏi"
+  },
+  {
+    "id": "SV002",
+    "ten": "Tran Thi B",
+    "diem_toan": 6,
+    "diem_ly": 5.5,
+    "diem_hoa": 7,
+    "diem_tb": 6.17,
+    "xep_loai": "Trung Bình"
+  },
+  {
+    "id": "SV003",
+    "ten": "Le Van C",
+    "diem_toan": 4,
+    "diem_ly": 3.5,
+    "diem_hoa": 5,
+    "diem_tb": 4.17,
+    "xep_loai": "Yếu"
+  },
+  {
+    "id": "SV004",
+    "ten": "Pham Thi D",
+    "diem_toan": 7.5,
+    "diem_ly": 7,
+    "diem_hoa": 7.5,
+    "diem_tb": 7.33,
+    "xep_loai": "Khá"
+  },
+  {
+    "id": "SV005",
+    "ten": "Hoang Van E",
+    "diem_toan": 8.5,
+    "diem_ly": 9,
+    "diem_hoa": 8,
+    "diem_tb": 8.5,
+    "xep_loai": "Giỏi"
+  }
+]
